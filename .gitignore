@@ -1,0 +1,41 @@
+# Eclipse
+
+.metadata/
+
+.settings/
+
+.classpath
+
+.project
+
+# Build outputs
+
+bin/
+
+out/
+
+target/
+
+build/
+
+.gradle/
+
+# IDEs
+
+.idea/
+
+*.iml
+
+.vscode/
+
+# Java
+
+*.class
+
+*.log
+
+# OS
+
+.DS_Store
+
+Thumbs.db
